@@ -9,5 +9,38 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-080621-9C5D-MonochromaticEmptyTrianglesFiveFourthsBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "93c1cf1883b18baef73df542683e46855cb219443971583da8f8eea40e32bfdf",
+      "source": {
+        "revision": "2961ef66a88f7bd8300759ebb0d6a25fadd64890",
+        "path": "README.md",
+        "sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf",
+        "authors": [
+          "Oswin Aichholzer",
+          "Ruy Fabila-Monroy",
+          "David Flores-Peñaloza",
+          "Thomas Hackl",
+          "Clemens Huemer",
+          "Jorge Urrutia"
+        ],
+        "locator": "Open Problem Garden 2435, sentence after the conjecture",
+        "prior_credit": "Aichholzer, Fabila-Monroy, Flores-Peñaloza, Hackl, Huemer and Urrutia proved Theorem 4 at CCCG 2008. Pach and Tóth later improved the exponent to 4/3."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles.",
+          "title": "The five-fourths lower bound for monochromatic empty triangles",
+          "value": "This gives a superlinear guarantee for empty triangles in every such coloring, including highly unbalanced ones."
+        },
+        "zh": {
+          "statement": "存在常数 c > 0 和整数 N，使得当 n ≥ N 时，实平面上任意无三点共线的 n 个点经过任意红蓝二染色后，至少确定 c n^(5/4) 个单色空三角形。",
+          "title": "单色空三角形数量的 5/4 次方下界",
+          "value": "即使两种颜色的点数相差很大，这一结果仍保证单色空三角形的数量超线性增长。"
+        }
+      }
+    }
+  }
 }
