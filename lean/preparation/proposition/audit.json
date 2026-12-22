@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "constant",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "plane",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "position",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "color",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "triple",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "same",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "empty",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The positive constant and the sufficiently large order avoid the three-point mixed-color obstruction explicitly discussed in the Garden comments. Color classes may be very unequal, and an all-one-color assignment is included.",
+      "clause": "bound",
+      "conclusion": "The coefficient times the real power with exponent five fourths is an asymptotic lower bound for the exact cardinality. The exponent is real division, so there is no natural-number truncation.",
+      "definitions": "A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+      "dependencies": "The target uses the finite set, collinearity, convex hull and natural cardinality definitions in the pinned Mathlib. The exact Lean input compiled at trust zero with warnings as errors using Lean 4.35.0.",
+      "hypotheses": "Every triple in the original point set is noncollinear, which is precisely general position for a finite planar point set. A Boolean map supplies the two colors without any balancing assumption.",
+      "nonvacuity": "Arbitrarily large finite sets in general position exist, for example distinct points on a parabola. A noncollinear three-point set colored one color gives an empty monochromatic triangle, whereas a mixed-color three-point set does not.",
+      "quantifiers": "The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered.",
+      "scope_and_credit": "The Garden post is dated October 2008 and names no author. The original paper by Aichholzer, Fabila-Monroy, Flores-Penaloza, Hackl, Huemer and Urrutia states the result. The later source explains the best bound and the relaxed one-interior-point result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f849456d283b95f75c3219e87024abaefb63764ae6313215cc4a49f041ee2470",
+  "repository": "lean4human/L4H-20261222-080621-9C5D-MonochromaticEmptyTrianglesFiveFourthsBound",
+  "reviewer_operation": "site-review-NLTrZTGm-hmsNiJPlN3RSGkN1DEB3wsa7Ds-5My0pu8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The known result in the sentence following the Garden conjecture matches Theorem 4 on PDF page two of the CCCG 2008 paper. Its proof on page three uses convex-layer removal, the order lemma and the discrepancy lemma and includes the unbalanced-color case. Its asymptotic lower exponent is five fourths exactly, and the Lean real power uses that rational exponent. The 2026 source introduction and Remark 1 confirms that Pach and Toth later improved the lower exponent to four thirds. The Garden sentence reports the older correct result, whose own complete proof is cited. The two existential parameters are a positive real constant and a natural cutoff, independent of the subsequent finite point set and its coloring. Every point set and every Boolean coloring beyond the cutoff is covered. A finite set of pairs of reals models the planar point set. The counted objects are unordered finite three-element subsets contained in that set. Their convex hull is closed, and its intersection with the original set is precisely the triple.",
+  "source_digest": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf",
+  "target_id": "proposition"
+}

@@ -1,0 +1,122 @@
+{
+  "clauses": [
+    {
+      "excerpt": "cn^{5/4}",
+      "id": "constant",
+      "lean_fragment": "∃ c : ℝ, 0 < c",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "points in the plane",
+      "id": "plane",
+      "lean_fragment": "∀ X : Finset (ℝ × ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "general position",
+      "id": "position",
+      "lean_fragment": "¬ Collinear ℝ (T : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "monochromatic",
+      "id": "color",
+      "lean_fragment": "∀ color : (ℝ × ℝ) → Bool",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "triangles",
+      "id": "triple",
+      "lean_fragment": "T ⊆ X ∧ T.card = 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "monochromatic",
+      "id": "same",
+      "lean_fragment": "∃ b : Bool, ∀ x ∈ T, color x = b",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "empty triangles",
+      "id": "empty",
+      "lean_fragment": "∩ convexHull ℝ (T : Set (ℝ × ℝ)) = (T : Set (ℝ × ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cn^{5/4}",
+      "id": "bound",
+      "lean_fragment": "c * (X.card : ℝ) ^ (5 / 4 : ℝ) ≤ (triangles.ncard : ℝ)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-2961ef66a88f7bd8300759ebb0d6a25fadd64890",
+  "reading": {
+    "en": {
+      "contribution": "This gives a superlinear guarantee for empty triangles in every such coloring, including highly unbalanced ones.",
+      "credit": "Aichholzer, Fabila-Monroy, Flores-Peñaloza, Hackl, Huemer and Urrutia proved Theorem 4 at CCCG 2008. Pach and Tóth later improved the exponent to 4/3.",
+      "motivation": "How many monochromatic triangles must be completely empty?",
+      "statement": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles.",
+      "title": "The five-fourths lower bound for monochromatic empty triangles"
+    },
+    "zh": {
+      "contribution": "即使两种颜色的点数相差很大，这一结果仍保证单色空三角形的数量超线性增长。",
+      "credit": "Aichholzer、Fabila-Monroy、Flores-Peñaloza、Hackl、Huemer 和 Urrutia 在 CCCG 2008 的定理 4 中证明了这一界。Pach 和 Tóth 后来把指数提高到 4/3。",
+      "motivation": "二色点集中至少有多少个内部完全为空的单色三角形？",
+      "statement": "存在常数 c > 0 和整数 N，使得当 n ≥ N 时，实平面上任意无三点共线的 n 个点经过任意红蓝二染色后，至少确定 c n^(5/4) 个单色空三角形。",
+      "title": "单色空三角形数量的 5/4 次方下界"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-080621-9C5D-MonochromaticEmptyTrianglesFiveFourthsBound",
+  "review_scope": {
+    "boundary_cases": "The threshold N is chosen before the set and coloring. For three noncollinear points colored red, blue, blue the count is zero. The asymptotic formulation is explicit in the conference result and explained in Garden comment 6785.",
+    "correspondence": {
+      "conclusion": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles.",
+      "correspondence": "The global Boolean function is used only on the given set. Any two-color assignment on that finite set extends to the plane. The set being counted lies in its finite power set. Each unordered triple is counted once. Intersecting with the whole point set excludes points of both colors.",
+      "definitions": "An empty triangle is an unordered triple whose closed convex hull contains no other point of the given set, of either color. A monochromatic triangle has three vertices of one color. The constants are uniform over all point sets and colorings.",
+      "hypotheses": "The threshold N is chosen before the set and coloring. For three noncollinear points colored red, blue, blue the count is zero. The asymptotic formulation is explicit in the conference result and explained in Garden comment 6785.",
+      "reviewer": "site-review-NLTrZTGm-hmsNiJPlN3RSGkN1DEB3wsa7Ds-5My0pu8",
+      "scope": "The constants are independent of the point set and coloring. The lower bound counts both colors together. No triangle containing an additional point is counted.",
+      "source_statement": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles."
+    },
+    "dependencies": "Mathlib finite sets and set cardinality, the real plane, collinearity, convex hulls and real powers.",
+    "domains": "An empty triangle is an unordered triple whose closed convex hull contains no other point of the given set, of either color. A monochromatic triangle has three vertices of one color. The constants are uniform over all point sets and colorings.",
+    "nonvacuity": "Arbitrarily large sets in general position exist, for instance distinct points on a parabola. Both colors are available for each point.",
+    "preparer": "site-publication-2961ef66a88f7bd8300759ebb0d6a25fadd64890",
+    "reviewer": "site-review-NLTrZTGm-hmsNiJPlN3RSGkN1DEB3wsa7Ds-5My0pu8",
+    "source_sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf",
+    "target_digest": "93c1cf1883b18baef73df542683e46855cb219443971583da8f8eea40e32bfdf"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Oswin Aichholzer",
+      "Ruy Fabila-Monroy",
+      "David Flores-Peñaloza",
+      "Thomas Hackl",
+      "Clemens Huemer",
+      "Jorge Urrutia"
+    ],
+    "locator": "Open Problem Garden 2435, sentence after the conjecture",
+    "path": "README.md",
+    "prior_credit": "Aichholzer, Fabila-Monroy, Flores-Peñaloza, Hackl, Huemer and Urrutia proved Theorem 4 at CCCG 2008. Pach and Tóth later improved the exponent to 4/3.",
+    "revision": "2961ef66a88f7bd8300759ebb0d6a25fadd64890",
+    "sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf"
+  },
+  "source_digest": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf",
+  "sources": {
+    "README.md": {
+      "sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Convex.Hull\nimport Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Set.Card\nimport Mathlib.Analysis.SpecialFunctions.Pow.Real\n\ndef wishpool_target_prop : Prop :=\n  ∃ c : ℝ, 0 < c ∧ ∃ N : ℕ, ∀ X : Finset (ℝ × ℝ), N ≤ X.card →\n    (∀ T : Finset (ℝ × ℝ), T ⊆ X → T.card = 3 → ¬ Collinear ℝ (T : Set (ℝ × ℝ))) →\n    ∀ color : (ℝ × ℝ) → Bool,\n      let triangles := {T : Finset (ℝ × ℝ) | T ⊆ X ∧ T.card = 3 ∧\n        (∃ b : Bool, ∀ x ∈ T, color x = b) ∧\n        (X : Set (ℝ × ℝ)) ∩ convexHull ℝ (T : Set (ℝ × ℝ)) = (T : Set (ℝ × ℝ))}\n      c * (X.card : ℝ) ^ (5 / 4 : ℝ) ≤ (triangles.ncard : ℝ)\n",
+    "state": "preparing",
+    "target_digest": "93c1cf1883b18baef73df542683e46855cb219443971583da8f8eea40e32bfdf"
+  },
+  "target_id": "proposition"
+}
