@@ -12,23 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "93c1cf1883b18baef73df542683e46855cb219443971583da8f8eea40e32bfdf",
-      "source": {
-        "revision": "2961ef66a88f7bd8300759ebb0d6a25fadd64890",
-        "path": "README.md",
-        "sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf",
-        "authors": [
-          "Oswin Aichholzer",
-          "Ruy Fabila-Monroy",
-          "David Flores-Peñaloza",
-          "Thomas Hackl",
-          "Clemens Huemer",
-          "Jorge Urrutia"
-        ],
-        "locator": "Open Problem Garden 2435, sentence after the conjecture",
-        "prior_credit": "Aichholzer, Fabila-Monroy, Flores-Peñaloza, Hackl, Huemer and Urrutia proved Theorem 4 at CCCG 2008. Pach and Tóth later improved the exponent to 4/3."
-      },
       "reading": {
         "en": {
           "statement": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles.",
@@ -40,7 +23,48 @@
           "title": "单色空三角形数量的 5/4 次方下界",
           "value": "即使两种颜色的点数相差很大，这一结果仍保证单色空三角形的数量超线性增长。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The threshold N is chosen before the set and coloring. For three noncollinear points colored red, blue, blue the count is zero. The asymptotic formulation is explicit in the conference result and explained in Garden comment 6785.",
+        "correspondence": {
+          "conclusion": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles.",
+          "correspondence": "The global Boolean function is used only on the given set. Any two-color assignment on that finite set extends to the plane. The set being counted lies in its finite power set. Each unordered triple is counted once. Intersecting with the whole point set excludes points of both colors.",
+          "definitions": "An empty triangle is an unordered triple whose closed convex hull contains no other point of the given set, of either color. A monochromatic triangle has three vertices of one color. The constants are uniform over all point sets and colorings.",
+          "hypotheses": "The threshold N is chosen before the set and coloring. For three noncollinear points colored red, blue, blue the count is zero. The asymptotic formulation is explicit in the conference result and explained in Garden comment 6785.",
+          "reviewer": "site-review-NLTrZTGm-hmsNiJPlN3RSGkN1DEB3wsa7Ds-5My0pu8",
+          "scope": "The constants are independent of the point set and coloring. The lower bound counts both colors together. No triangle containing an additional point is counted.",
+          "source_statement": "There exist an absolute constant c > 0 and an integer N such that every red-blue coloring of any n ≥ N points in the real plane with no three collinear determines at least c n^(5/4) monochromatic empty triangles."
+        },
+        "dependencies": "Mathlib finite sets and set cardinality, the real plane, collinearity, convex hulls and real powers.",
+        "domains": "An empty triangle is an unordered triple whose closed convex hull contains no other point of the given set, of either color. A monochromatic triangle has three vertices of one color. The constants are uniform over all point sets and colorings.",
+        "evidence": {
+          "audit_sha256": "7728c92dcc80cc56db7ebefbeb62869d276a8802cb61946add484753e729b012",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f849456d283b95f75c3219e87024abaefb63764ae6313215cc4a49f041ee2470"
+        },
+        "nonvacuity": "Arbitrarily large sets in general position exist, for instance distinct points on a parabola. Both colors are available for each point.",
+        "preparer": "site-publication-2961ef66a88f7bd8300759ebb0d6a25fadd64890",
+        "reviewer": "site-review-NLTrZTGm-hmsNiJPlN3RSGkN1DEB3wsa7Ds-5My0pu8",
+        "source_sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf",
+        "target_digest": "93c1cf1883b18baef73df542683e46855cb219443971583da8f8eea40e32bfdf"
+      },
+      "source": {
+        "authors": [
+          "Oswin Aichholzer",
+          "Ruy Fabila-Monroy",
+          "David Flores-Peñaloza",
+          "Thomas Hackl",
+          "Clemens Huemer",
+          "Jorge Urrutia"
+        ],
+        "locator": "Open Problem Garden 2435, sentence after the conjecture",
+        "path": "README.md",
+        "prior_credit": "Aichholzer, Fabila-Monroy, Flores-Peñaloza, Hackl, Huemer and Urrutia proved Theorem 4 at CCCG 2008. Pach and Tóth later improved the exponent to 4/3.",
+        "revision": "2961ef66a88f7bd8300759ebb0d6a25fadd64890",
+        "sha256": "735378114b576e38dee1a84ec280b7f5abcecccde5002bed0fdb4205bb4c2ccf"
+      },
+      "state": "ready",
+      "target_digest": "93c1cf1883b18baef73df542683e46855cb219443971583da8f8eea40e32bfdf"
     }
   }
 }
